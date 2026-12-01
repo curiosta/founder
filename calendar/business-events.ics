@@ -5,72 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Business events in India (founder.curiosta.com)
 BEGIN:VEVENT
-UID:ev-dussehra-to-diwali-festive-buying-season-2026-10-20@founder.curiosta
- .com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261109
-SUMMARY:Dussehra to Diwali festive buying season
-LOCATION:All India
-DESCRIPTION:Peak sales weeks for FMCG\, vehicles\, durables and gifts: stoc
- k\, credit and staffing plans for traders and dealers revolve around these
-  dates.\nOrganiser: Gazetted holidays: Department of Personnel & Training 
- (DoPT)\, Government of India\nDates change: always confirm on the organise
- r's official site: https://dopt.gov.in/\nDates last checked 5 October 2026
- .
-URL:https://dopt.gov.in/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-india-international-trade-fair-iitf-45th-edition-2026-11-13@founder.
- curiosta.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261128
-SUMMARY:India International Trade Fair (IITF)\, 45th edition
-LOCATION:New Delhi (Bharat Mandapam)
-DESCRIPTION:India's biggest mixed trade-plus-public fair: traders can find 
- new suppliers and test products on lakhs of visitors\; MSMEs can get subsi
- dised stalls in the MSME pavilion.\nOrganiser: India Trade Promotion Organ
- isation (ITPO)\, Ministry of Commerce & Industry\nDates change: always con
- firm on the organiser's official site: https://www.indiatradefair.com/\nDa
- tes last checked 5 October 2026.
-URL:https://www.indiatradefair.com/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-bengaluru-tech-summit-bts-2026-11-17@founder.curiosta.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261120
-SUMMARY:Bengaluru Tech Summit (BTS)
-LOCATION:Bengaluru (BIEC)
-DESCRIPTION:Big state-run tech and deep-tech event with startup pavilion\, 
- pitches and R&D labs: strong for tech startups seeking investors and partn
- ers.\nOrganiser: Government of Karnataka\nDates change: always confirm on 
- the organiser's official site: https://www.bengalurutechsummit.com/\nDates
-  last checked 5 October 2026.
-URL:https://www.bengalurutechsummit.com/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-cphi-pmec-india-pharma-ingredients-and-machinery-2026-11-23@founder.
- curiosta.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261127
-SUMMARY:CPHI & PMEC India (pharma ingredients and machinery)
-LOCATION:New Delhi (Yashobhoomi) and Greater Noida (IEML)
-DESCRIPTION:Largest pharma supply-chain show in India: API\, excipient\, pa
- ckaging and machinery suppliers meet pharma buyers.\nOrganiser: Informa Ma
- rkets\nDates change: always confirm on the organiser's official site: http
- s://www.cphi.com/india/\nDates last checked 5 October 2026.
-URL:https://www.cphi.com/india/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-advance-tax-instalments-2026-12-15@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Advance tax instalments
@@ -83,9 +19,26 @@ URL:https://www.incometax.gov.in/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-india-international-science-festival-iisf-2026-12-19@founder.curiost
+ a.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261223
+SUMMARY:India International Science Festival (IISF)
+LOCATION:Pune (five campuses)
+DESCRIPTION:Large government science fair with startup and technology expos
+ : for R&D founders to show products and meet labs.\nOrganiser: Ministry of
+  Science & Technology / Ministry of Earth Sciences with Vijnana Bharati\nD
+ ates change: always confirm on the organiser's official site: https://www.
+ pib.gov.in/PressReleasePage.aspx?PRID=2180415\nDates last checked 5 Octobe
+ r 2026.
+URL:https://www.pib.gov.in/PressReleasePage.aspx?PRID=2180415
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-gst-annual-return-gstr-9-gstr-9c-due-date-2026-12-31@founder.curiost
  a.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:GST annual return (GSTR-9 / GSTR-9C) due date
@@ -100,7 +53,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-indusfood-2027-01-08@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:Indusfood
@@ -115,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-vibrant-gujarat-global-summit-2027-01-10@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270113
 SUMMARY:Vibrant Gujarat Global Summit
@@ -131,7 +84,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev-national-startup-day-and-startup-india-innovation-week-2027-01-16@fo
  under.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:National Startup Day and Startup India Innovation Week
@@ -147,7 +100,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev-imtex-machine-tools-manufacturing-technology-2027-01-21@founder.curi
  osta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270128
 SUMMARY:IMTEX (machine tools & manufacturing technology)
@@ -162,7 +115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-india-energy-week-2027-01-28@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:India Energy Week
@@ -180,7 +133,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev-india-international-seafood-show-iiss-2027-01-28@founder.curiosta.co
  m
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270130
 SUMMARY:India International Seafood Show (IISS)
@@ -196,7 +149,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev-bharat-mobility-global-expo-successor-to-auto-expo-2027-02-04@founde
  r.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270210
 SUMMARY:Bharat Mobility Global Expo (successor to Auto Expo)
@@ -212,7 +165,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-aero-india-2027-02-08@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270213
 SUMMARY:Aero India
@@ -227,7 +180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-acrex-india-hvac-refrigeration-2027-02-11@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270214
 SUMMARY:ACREX India (HVAC & refrigeration)
@@ -241,8 +194,24 @@ URL:https://acrex.in/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-bharat-tex-2027-02-17@founder.curiosta.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270221
+SUMMARY:Bharat Tex
+LOCATION:New Delhi (Bharat Mandapam)
+DESCRIPTION:Whole textile chain under one roof: textile traders and garment
+ /fabric makers meet global buyers and new suppliers.\nOrganiser: Bharat Te
+ x Trade Federation (textile export promotion councils and industry bodies)
+ \, supported by Ministry of Textiles\nDates change: always confirm on the 
+ organiser's official site: https://bharat-tex.com/\nDates last checked 5 O
+ ctober 2026.
+URL:https://bharat-tex.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-elecrama-2027-02-20@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270225
 SUMMARY:ELECRAMA
@@ -256,8 +225,23 @@ URL:https://elecrama.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-nasscom-technology-leadership-forum-ntlf-2027-02-24@founder.curiosta
+ .com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270226
+SUMMARY:NASSCOM Technology & Leadership Forum (NTLF)
+LOCATION:Mumbai (Fairmont)
+DESCRIPTION:IT industry's flagship forum: tech startups and services firms 
+ follow AI and enterprise tech trends and meet large IT buyers.\nOrganiser:
+  NASSCOM\nDates change: always confirm on the organiser's official site: h
+ ttps://www.nasscom.in/ntlf/\nDates last checked 5 October 2026.
+URL:https://www.nasscom.in/ntlf/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-national-science-day-2027-02-28@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:National Science Day
@@ -270,11 +254,11 @@ URL:https://dst.gov.in/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-aahar-the-international-food-hospitality-fair-2027-03-02@founder.cur
+UID:ev-aahar-the-international-food-hospitality-fair-2027-03-01@founder.cur
  iosta.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20270302
-DTEND;VALUE=DATE:20270307
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270306
 SUMMARY:AAHAR - The International Food & Hospitality Fair
 LOCATION:New Delhi (Bharat Mandapam)
 DESCRIPTION:Main B2B fair for food\, beverage\, kitchen and hotel supplies:
@@ -288,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev-ihgf-delhi-fair-spring-handicrafts-home-gifts-2027-03-15@founder.cur
  iosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270320
 SUMMARY:IHGF Delhi Fair (Spring) - handicrafts\, home\, gifts
@@ -304,7 +288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-convergence-india-expo-2027-03-23@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270326
 SUMMARY:Convergence India Expo
@@ -319,7 +303,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-world-intellectual-property-day-2027-04-26@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:World Intellectual Property Day
@@ -335,7 +319,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev-msme-form-1-half-yearly-return-payments-delayed-beyond-45-da-2027-04
  -30@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:MSME Form-1 half-yearly return (payments delayed beyond 45 days)
@@ -350,7 +334,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-national-technology-day-2027-05-11@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:National Technology Day
@@ -365,9 +349,24 @@ URL:https://dst.gov.in/national-technology-day
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-india-energy-storage-week-iesw-2027-05-26@founder.curiosta.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:India Energy Storage Week (IESW)
+LOCATION:New Delhi (Bharat Mandapam)
+DESCRIPTION:Batteries\, EV and charging focus: EV dealers\, battery makers 
+ and clean-energy startups track technology and supply-chain localisation.\
+ nOrganiser: India Energy Storage Alliance (IESA)\nDates change: always con
+ firm on the organiser's official site: https://www.energystorageweek.in/\n
+ Dates last checked 5 October 2026.
+URL:https://www.energystorageweek.in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-international-msme-day-udyami-bharat-msme-day-2027-06-27@founder.cur
  iosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:International MSME Day (Udyami Bharat - MSME Day)
@@ -382,7 +381,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-icar-foundation-day-2027-07-16@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:ICAR Foundation Day
@@ -396,8 +395,39 @@ URL:https://icar.org.in/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-iphex-international-pharma-exhibition-2027-08-19@founder.curiosta.co
+ m
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270822
+SUMMARY:iPHEX (International Pharma Exhibition)
+LOCATION:New Delhi (Bharat Mandapam)
+DESCRIPTION:Export-focused pharma show with foreign regulators and buyers: 
+ for pharma and medical product makers seeking export markets.\nOrganiser: 
+ Pharmaceuticals Export Promotion Council of India (Pharmexcil)\nDates chan
+ ge: always confirm on the organiser's official site: https://pharmexcil.co
+ m/\nDates last checked 5 October 2026.
+URL:https://pharmexcil.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-global-fintech-fest-gff-2027-08-31@founder.curiosta.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270904
+SUMMARY:Global Fintech Fest (GFF)
+LOCATION:Mumbai (Jio World Centre)
+DESCRIPTION:Main fintech event in India\, with regulators attending: for fi
+ ntech startups and businesses adopting digital payments and credit.\nOrgan
+ iser: Payments Council of India\, NPCI and Fintech Convergence Council\nDa
+ tes change: always confirm on the organiser's official site: https://www.g
+ lobalfintechfest.com/\nDates last checked 5 October 2026.
+URL:https://www.globalfintechfest.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-csir-foundation-day-2027-09-26@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:CSIR Foundation Day
@@ -411,9 +441,41 @@ URL:https://www.csir.res.in/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-world-food-india-2027-09-27@founder.curiosta.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:World Food India
+LOCATION:New Delhi (Bharat Mandapam)
+DESCRIPTION:Government's flagship food-processing show: food traders\, proc
+ essors and food-tech startups meet buyers\, investors and scheme officials
+ .\nOrganiser: Ministry of Food Processing Industries (MoFPI)\nDates change
+ : always confirm on the organiser's official site: https://www.worldfoodin
+ dia.gov.in/\nDates last checked 5 October 2026.
+URL:https://www.worldfoodindia.gov.in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dussehra-to-diwali-festive-buying-season-2027-10-09@founder.curiosta
+ .com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271030
+SUMMARY:Dussehra to Diwali festive buying season
+LOCATION:All India
+DESCRIPTION:Peak sales weeks for FMCG\, vehicles\, durables and gifts: stoc
+ k\, credit and staffing plans for traders and dealers revolve around these
+  dates.\nOrganiser: Gazetted holidays: Department of Personnel & Training 
+ (DoPT)\, Government of India\nDates change: always confirm on the organise
+ r's official site: https://dopt.gov.in/\nDates last checked 5 October 2026
+ .
+URL:https://dopt.gov.in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-ihgf-delhi-fair-autumn-handicrafts-home-gifts-2027-10-15@founder.cur
  iosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271020
 SUMMARY:IHGF Delhi Fair (Autumn) - handicrafts\, home\, gifts
@@ -427,8 +489,55 @@ URL:https://ihgfdelhifair.in/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-india-international-trade-fair-iitf-46th-edition-2027-11-07@founder.
+ curiosta.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271129
+SUMMARY:India International Trade Fair (IITF)\, 46th edition
+LOCATION:New Delhi (Bharat Mandapam)
+DESCRIPTION:India's biggest mixed trade-plus-public fair: traders can find 
+ new suppliers and test products on lakhs of visitors\; MSMEs can get subsi
+ dised stalls in the MSME pavilion.\nOrganiser: India Trade Promotion Organ
+ isation (ITPO)\, Ministry of Commerce & Industry\nDates change: always con
+ firm on the organiser's official site: https://www.indiatradefair.com/\nDa
+ tes last checked 5 October 2026.
+URL:https://www.indiatradefair.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bengaluru-tech-summit-bts-2027-11-17@founder.curiosta.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:Bengaluru Tech Summit (BTS)
+LOCATION:Bengaluru (BIEC)
+DESCRIPTION:Big state-run tech and deep-tech event with startup pavilion\, 
+ pitches and R&D labs: strong for tech startups seeking investors and partn
+ ers.\nOrganiser: Government of Karnataka\nDates change: always confirm on 
+ the organiser's official site: https://www.bengalurutechsummit.com/\nDates
+  last checked 5 October 2026.
+URL:https://www.bengalurutechsummit.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cphi-pmec-india-pharma-ingredients-and-machinery-2027-11-22@founder.
+ curiosta.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271127
+SUMMARY:CPHI & PMEC India (pharma ingredients and machinery)
+LOCATION:New Delhi (Yashobhoomi) and Greater Noida (IEML)
+DESCRIPTION:Largest pharma supply-chain show in India: API\, excipient\, pa
+ ckaging and machinery suppliers meet pharma buyers.\nOrganiser: Informa Ma
+ rkets\nDates change: always confirm on the organiser's official site: http
+ s://www.cphi.com/india/\nDates last checked 5 October 2026.
+URL:https://www.cphi.com/india/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-india-rubber-expo-ire-2028-01-19@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20280119
 DTEND;VALUE=DATE:20280123
 SUMMARY:India Rubber Expo (IRE)
@@ -443,7 +552,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-acma-automechanika-new-delhi-2028-02-03@founder.curiosta.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20280203
 DTEND;VALUE=DATE:20280206
 SUMMARY:ACMA Automechanika New Delhi
