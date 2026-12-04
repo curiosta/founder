@@ -714,3 +714,31 @@ h2[id],h3[id]{scroll-margin-top:100px}
 .ibp-summary h2{font-size:1.15rem;margin:0 0 .5em}
 .ibp-short{margin:0;padding-left:1.3em}
 .ibp-short li{margin:.3em 0}
+
+/* /startups/ and /startups/<sector>/: cards, PESTEL points, source list. Brand tokens only, no new colours. */
+.sup-page .dek{max-width:60ch}
+.sup-cards{list-style:none;margin:1em 0 1.6em;padding:0;display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:720px){.sup-cards{grid-template-columns:1fr 1fr}}
+.sup-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);min-width:0}
+.sup-card h3{margin:0 0 .4em;font-size:1.2rem;overflow-wrap:anywhere}
+.sup-card p{margin:0 0 .6em;font-size:.95rem;overflow-wrap:anywhere}
+.sup-k{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--sea-500);font-weight:600}
+.sup-lv{margin-top:.2em}
+.sup-lv .lvl-tag{margin:0 6px 6px 0;font-size:.72rem}
+.sup-ladder{list-style:none;padding:0;margin:0}
+.sup-ladder li{margin:0 0 .8em}
+.sup-pts{list-style:none;margin:0;padding:0}
+.sup-pt{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 10px;scroll-margin-top:100px}
+.sup-pt p{margin:0 0 .45em;overflow-wrap:anywhere}
+.sup-pt p:last-child{margin-bottom:0}
+.sup-other{color:var(--ink-2)}
+.sup-ref{font-family:var(--mono);font-size:.78rem;white-space:nowrap;padding:0 1px}
+.sup-factor{margin:1.5em 0}
+.sup-factor h3{margin-top:.2em}
+.sup-dl{margin:1em 0 1.2em}
+.sup-dl dt{font-family:var(--serif);font-weight:600;font-size:1.1rem}
+.sup-dl dd{margin:0 0 .7em}
+.sup-sources ol{padding-left:1.3em}
+.sup-sources li{margin:0 0 .65em;font-size:.92rem;overflow-wrap:anywhere;scroll-margin-top:100px}
+.sup-table td,.sup-table th{overflow-wrap:break-word}
+.sup-facts .fw-wide table{min-width:0}
