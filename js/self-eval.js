@@ -138,6 +138,7 @@
     });
     html += planBlock(best[0], subIds[0]);
     html += '<p class="model-note"><span class="tag-model">Manoj\'s model</span> <strong>Target level, not validated.</strong> This is the level your answers point to on Manoj\'s four-level model. It is based on that model and has not been validated: it is a guide to your wishes, not a verdict. Staying at a level you like is a good result; the ladder is not a rule that everyone should climb.</p>';
+    html += '<p class="review-link note"><strong>Want feedback on your business?</strong> <a href="/review/">Ask for a review of your business</a>. Manoj reads your request and replies to you in private.</p>';
     html += '<p><button type="button" class="btn se-again">Change my answers</button></p>';
     result.innerHTML = html;
     result.hidden = false;
